@@ -1,1 +1,114 @@
-<h1>hello</h1>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牛牧原 (Niu Muyuan) | 个人主页</title>
+    <!-- 引入 Tailwind CSS 框架 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- 顶部导航 / 头部信息 -->
+    <header class="bg-white shadow-sm py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center md:text-left md:flex md:items-center md:justify-between">
+            <div>
+                <h1 class="text-4xl font-bold text-gray-900 mb-2">牛牧原 (Niu Muyuan)</h1>
+                <p class="text-xl text-blue-600 font-medium mb-4">硕士研究生 | 深度学习与神经符号AI研究者 | 软件开发工程师</p>
+                <div class="flex justify-center md:justify-start space-x-4 text-gray-500">
+                    <a href="#" class="hover:text-blue-600 transition"><i class="fab fa-github text-2xl"></i></a>
+                    <a href="#" class="hover:text-blue-600 transition"><i class="fas fa-envelope text-2xl"></i></a>
+                    <!-- 可自行添加 Google Scholar 链接 -->
+                </div>
+            </div>
+            <!-- 头像占位符，可将 src 替换为你自己的照片链接 -->
+            <div class="mt-8 md:mt-0 flex justify-center">
+                <img src="https://ui-avatars.com/api/?name=Niu+Muyuan&background=0D8ABC&color=fff&size=150" alt="牛牧原" class="rounded-full shadow-lg h-32 w-32 object-cover">
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="max-w-4xl mx-auto px-6 py-12 space-y-16">
+
+        <!-- 个人简介 -->
+        <section>
+            <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-600 pb-2 mb-6 inline-block">关于我</h2>
+            <p class="text-gray-700 leading-relaxed text-lg">
+                我是一名专注于深度学习与医学图像处理的研究者，主要探索神经符号人工智能（Neuro-symbolic AI）在实际医疗诊断中的应用。我致力于将符号逻辑推理（如一阶逻辑、Prolog 知识库）与神经网络架构相融合，以提高模型的可解释性和准确度。
+                此外，我在前端 UI 开发和软件工程（Python, C#, Unity UXML, WPF）方面拥有丰富的实战经验。在工作与科研之余，我非常热爱钢琴演奏。
+            </p>
+        </section>
+
+        <!-- 学术成果 -->
+        <section>
+            <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-600 pb-2 mb-6 inline-block">学术成果</h2>
+            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                <h3 class="text-xl font-bold text-gray-900 mb-2">A Knowledge-Guided Reasoning Framework Fusing Image and Metadata for Interpretable Skin Disease Classification</h3>
+                <p class="text-gray-600 mb-3"><strong>Niu Muyuan</strong>, et al. | <em>(在此填写期刊/会议名称, 2026)</em></p>
+                <p class="text-gray-700 text-sm mb-4">
+                    该论文提出了一种融合图像特征与元数据的知识图谱引导推理框架，通过引入逻辑推理机制（包含消融实验验证），显著提升了皮肤病分类任务中神经网络的透明度与可解释性。
+                </p>
+                <div class="flex space-x-3">
+                    <a href="#" class="px-4 py-2 bg-gray-100 text-gray-700 rounded-md text-sm hover:bg-gray-200 transition">PDF 链接</a>
+                    <a href="#" class="px-4 py-2 bg-gray-100 text-gray-700 rounded-md text-sm hover:bg-gray-200 transition">GitHub 代码</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 项目经历 -->
+        <section>
+            <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-600 pb-2 mb-6 inline-block">项目经历</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- 项目 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-brain text-blue-500 text-xl mr-3"></i>
+                        <h3 class="text-lg font-bold text-gray-900">MetaKR 框架开发</h3>
+                    </div>
+                    <p class="text-gray-700 text-sm mb-4">
+                        基于 PyTorch 开发的皮肤病分类溯因学习框架。使用 ISIC 2019 和 SKINCON 数据集进行训练与测试，通过编写性能评测脚本评估模型复杂度，相较于传统骨干网络取得了更好的表现。
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-50 text-blue-600 px-2 py-1 rounded text-xs">PyTorch</span>
+                        <span class="bg-blue-50 text-blue-600 px-2 py-1 rounded text-xs">Prolog</span>
+                        <span class="bg-blue-50 text-blue-600 px-2 py-1 rounded text-xs">Deep Learning</span>
+                    </div>
+                </div>
+
+                <!-- 项目 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-desktop text-blue-500 text-xl mr-3"></i>
+                        <h3 class="text-lg font-bold text-gray-900">SZ12 列车控制系统 UI 开发</h3>
+                    </div>
+                    <p class="text-gray-700 text-sm mb-4">
+                        负责 SZ12 TCMS (列车控制与管理系统) 的用户界面开发。使用 C# 和 Unity UXML 实现了广播站主页与系统维护界面的高响应度交互逻辑。
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-50 text-blue-600 px-2 py-1 rounded text-xs">C#</span>
+                        <span class="bg-blue-50 text-blue-600 px-2 py-1 rounded text-xs">Unity UXML</span>
+                        <span class="bg-blue-50 text-blue-600 px-2 py-1 rounded text-xs">WPF</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 底部版权 -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+        <p>&copy; 2026 牛牧原 (Niu Muyuan). All rights reserved.</p>
+        <p class="mt-2 text-sm">Crafted with Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
